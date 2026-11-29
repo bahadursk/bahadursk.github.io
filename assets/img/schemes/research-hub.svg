@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d">
+<title id="t">AURA Lab research themes</title>
+<desc id="d">An animated diagram: the AURA Lab nucleus, circled by three electron orbits, connected by flowing links to six research themes: AI/ML materials design, quantum chemical simulations, data-driven discovery, excited-state engineering, triplet management and energy transfer, and hyperphosphorescent OLEDs.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fbf7ff"/><stop offset=".55" stop-color="#f1ecff"/><stop offset="1" stop-color="#e3f6fb"/>
+  </linearGradient>
+  <radialGradient id="core" cx=".5" cy=".42" r=".6">
+    <stop offset="0" stop-color="#ffffff"/><stop offset=".75" stop-color="#f6f1ff"/><stop offset="1" stop-color="#e9ddff"/>
+  </radialGradient>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7c3aed"/><stop offset=".5" stop-color="#2563eb"/><stop offset="1" stop-color="#06b6d4"/>
+  </linearGradient>
+  <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+    <stop offset=".55" stop-color="#a78bfa" stop-opacity=".35"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="sh" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#3b1d8f" flood-opacity=".14"/></filter>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <path id="o1" d="M270,295 a130,48 0 1,0 260,0 a130,48 0 1,0 -260,0"/>
+</defs>
+<style>
+  .lbl{font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:15px;font-weight:600;fill:#1e1040}
+  .num{font-family:Inter,system-ui,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em}
+  .brand{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-size:27px;font-weight:600;fill:#1e1040}
+  .tag{font-family:Inter,system-ui,sans-serif;font-size:8.5px;letter-spacing:.16em;fill:#6d5a9c}
+  .flow{stroke-dasharray:2 9;stroke-linecap:round;animation:flow 1.6s linear infinite}
+  @keyframes flow{to{stroke-dashoffset:-22}}
+  .halo{transform-origin:400px 295px;animation:breathe 3.6s ease-in-out infinite}
+  @keyframes breathe{0%,100%{transform:scale(.92);opacity:.55}50%{transform:scale(1.08);opacity:1}}
+  .spin{transform-origin:400px 295px;animation:spin 60s linear infinite}
+  .spin2{transform-origin:400px 295px;animation:spin 90s linear infinite reverse}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .tw{animation:tw 3s ease-in-out infinite}
+  @keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+  .node{animation:bob 5s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+
+<rect width="800" height="600" rx="28" fill="url(#bg)"/>
+
+<!-- twinkling background specks -->
+<g fill="#7c3aed">
+  <circle class="tw" cx="70" cy="70" r="2"/><circle class="tw" style="animation-delay:.6s" cx="735" cy="60" r="1.8"/>
+  <circle class="tw" style="animation-delay:1.2s" cx="60" cy="300" r="1.6"/><circle class="tw" style="animation-delay:1.8s" cx="745" cy="300" r="2"/>
+  <circle class="tw" style="animation-delay:2.4s" cx="90" cy="560" r="1.8"/><circle class="tw" style="animation-delay:.9s" cx="715" cy="555" r="1.6"/>
+  <circle class="tw" style="animation-delay:1.5s" cx="270" cy="40" r="1.5"/><circle class="tw" style="animation-delay:2.1s" cx="540" cy="572" r="1.5"/>
+</g>
+
+<!-- slow outer rings -->
+<g class="spin" fill="none" stroke="#7c3aed" stroke-opacity=".18">
+  <circle cx="400" cy="295" r="178" stroke-dasharray="1 7" stroke-width="2" stroke-linecap="round"/>
+</g>
+<g class="spin2" fill="none" stroke="#06b6d4" stroke-opacity=".22">
+  <circle cx="400" cy="295" r="196" stroke-dasharray="26 14" stroke-width="1.2"/>
+</g>
+
+<!-- flowing connectors (nucleus to themes) -->
+<g fill="none" stroke-width="2.4">
+  <path class="flow" stroke="#7c3aed" d="M400,105 L400,205"/>
+  <path class="flow" stroke="#2563eb" d="M545,205 L478,250" style="animation-delay:-.3s"/>
+  <path class="flow" stroke="#0891b2" d="M545,385 L478,340" style="animation-delay:-.6s"/>
+  <path class="flow" stroke="#d97706" d="M400,485 L400,385" style="animation-delay:-.9s"/>
+  <path class="flow" stroke="#e11d48" d="M255,385 L322,340" style="animation-delay:-1.2s"/>
+  <path class="flow" stroke="#16a34a" d="M255,205 L322,250" style="animation-delay:-1.5s"/>
+</g>
+
+<!-- nucleus -->
+<circle class="halo" cx="400" cy="295" r="118" fill="url(#halo)"/>
+<g fill="none" stroke-width="1.6">
+  <use href="#o1" stroke="#7c3aed" stroke-opacity=".55"/>
+  <use href="#o1" stroke="#2563eb" stroke-opacity=".5" transform="rotate(60 400 295)"/>
+  <use href="#o1" stroke="#06b6d4" stroke-opacity=".55" transform="rotate(120 400 295)"/>
+</g>
+<!-- electrons riding the orbits -->
+<g filter="url(#glow)">
+  <circle r="5.5" fill="#7c3aed"><animateMotion dur="5.5s" repeatCount="indefinite"><mpath href="#o1"/></animateMotion></circle>
+  <g transform="rotate(60 400 295)"><circle r="5" fill="#2563eb"><animateMotion dur="7s" repeatCount="indefinite" begin="-2s"><mpath href="#o1"/></animateMotion></circle></g>
+  <g transform="rotate(120 400 295)"><circle r="5" fill="#06b6d4"><animateMotion dur="8.5s" repeatCount="indefinite" begin="-4s"><mpath href="#o1"/></animateMotion></circle></g>
+</g>
+
+<circle cx="400" cy="295" r="80" fill="url(#core)" stroke="url(#ring)" stroke-width="3" filter="url(#sh)"/>
+<path d="M400,240 l5,12 12,5 -12,5 -5,12 -5,-12 -12,-5 12,-5z" fill="#7c3aed" filter="url(#glow)">
+  <animateTransform attributeName="transform" type="rotate" values="0 400 257;45 400 257;0 400 257" dur="6s" repeatCount="indefinite"/>
+</path>
+<text x="400" y="306" text-anchor="middle" class="brand">AURA Lab</text>
+<text x="400" y="327" text-anchor="middle" class="tag">DATA · THEORY · LIGHT</text>
+
+<!-- theme nodes -->
+<g filter="url(#sh)">
+  <!-- 1 top -->
+  <g class="node">
+    <rect x="282" y="50" width="246" height="58" rx="29" fill="#fff" stroke="#7c3aed" stroke-opacity=".45"/>
+    <circle cx="320" cy="79" r="19" fill="#7c3aed" fill-opacity=".12" stroke="#7c3aed" stroke-width="1.6"/>
+    <g stroke="#7c3aed" stroke-width="1.4" fill="#7c3aed"><line x1="311" y1="72" x2="320" y2="79"/><line x1="311" y1="86" x2="320" y2="79"/><line x1="320" y1="79" x2="330" y2="73"/><line x1="320" y1="79" x2="330" y2="85"/><circle cx="311" cy="72" r="2.4"/><circle cx="311" cy="86" r="2.4"/><circle cx="320" cy="79" r="2.8"/><circle cx="330" cy="73" r="2.4"/><circle cx="330" cy="85" r="2.4"/></g>
+    <text x="348" y="74" class="num" style="fill:#7c3aed">01</text>
+    <text x="348" y="93" class="lbl">AI/ML Materials Design</text>
+  </g>
+  <!-- 2 upper right -->
+  <g class="node" style="animation-delay:-.8s">
+    <rect x="530" y="153" width="200" height="72" rx="30" fill="#fff" stroke="#2563eb" stroke-opacity=".45"/>
+    <circle cx="560" cy="189" r="19" fill="#2563eb" fill-opacity=".12" stroke="#2563eb" stroke-width="1.6"/>
+    <g fill="none" stroke="#2563eb" stroke-width="1.3"><ellipse cx="560" cy="189" rx="11" ry="4.5"/><ellipse cx="560" cy="189" rx="11" ry="4.5" transform="rotate(60 560 189)"/><ellipse cx="560" cy="189" rx="11" ry="4.5" transform="rotate(120 560 189)"/></g><circle cx="560" cy="189" r="2.4" fill="#2563eb"/>
+    <text x="588" y="181" class="num" style="fill:#2563eb">02</text>
+    <text x="588" y="202" class="lbl">Quantum Chemical</text>
+    <text x="588" y="219" class="lbl">Simulations</text>
+  </g>
+  <!-- 3 lower right -->
+  <g class="node" style="animation-delay:-1.6s">
+    <rect x="530" y="372" width="242" height="58" rx="29" fill="#fff" stroke="#0891b2" stroke-opacity=".45"/>
+    <circle cx="560" cy="401" r="19" fill="#0891b2" fill-opacity=".12" stroke="#0891b2" stroke-width="1.6"/>
+    <g fill="#0891b2"><circle cx="552" cy="408" r="2"/><circle cx="557" cy="402" r="2"/><circle cx="562" cy="404" r="2"/><circle cx="566" cy="396" r="2"/><circle cx="570" cy="393" r="2"/></g><line x1="549" y1="411" x2="572" y2="391" stroke="#0891b2" stroke-width="1.3" stroke-dasharray="3 2"/>
+    <text x="588" y="396" class="num" style="fill:#0891b2">03</text>
+    <text x="588" y="414" class="lbl">Data-Driven Discovery</text>
+  </g>
+  <!-- 4 bottom -->
+  <g class="node" style="animation-delay:-2.4s">
+    <rect x="290" y="476" width="220" height="72" rx="30" fill="#fff" stroke="#d97706" stroke-opacity=".5"/>
+    <circle cx="315" cy="511" r="19" fill="#d97706" fill-opacity=".12" stroke="#d97706" stroke-width="1.6"/>
+    <g stroke="#d97706" stroke-width="1.6"><line x1="305" y1="502" x2="325" y2="502"/><line x1="305" y1="520" x2="325" y2="520"/><path d="M311,518 v-12 m-3,3 l3,-3 3,3" fill="none"/><path d="M319,504 v12 m-3,-3 l3,3 3,-3" fill="none" stroke="#e11d48"/></g>
+    <text x="343" y="502" class="num" style="fill:#d97706">04</text>
+    <text x="343" y="520" class="lbl">Excited-State</text>
+    <text x="343" y="537" class="lbl">Engineering</text>
+  </g>
+  <!-- 5 lower left -->
+  <g class="node" style="animation-delay:-3.2s">
+    <rect x="30" y="365" width="240" height="72" rx="30" fill="#fff" stroke="#e11d48" stroke-opacity=".45"/>
+    <circle cx="70" cy="401" r="19" fill="#e11d48" fill-opacity=".1" stroke="#e11d48" stroke-width="1.6"/>
+    <g stroke="#e11d48" stroke-width="1.5" fill="none"><line x1="59" y1="395" x2="67" y2="395"/><line x1="73" y1="407" x2="81" y2="407"/><path d="M66,397 q5,8 9,8"/><path d="M72,402 l3,3 -4,1"/></g>
+    <text x="98" y="390" class="num" style="fill:#e11d48">05</text>
+    <text x="98" y="408" class="lbl">Triplet Management</text>
+    <text x="98" y="425" class="lbl">&amp; Energy Transfer</text>
+  </g>
+  <!-- 6 upper left -->
+  <g class="node" style="animation-delay:-4s">
+    <rect x="30" y="153" width="240" height="72" rx="30" fill="#fff" stroke="#16a34a" stroke-opacity=".45"/>
+    <circle cx="70" cy="189" r="19" fill="#16a34a" fill-opacity=".1" stroke="#16a34a" stroke-width="1.6"/>
+    <g><rect x="59" y="180" width="22" height="4" rx="1" fill="#16a34a" fill-opacity=".45"/><rect x="59" y="186" width="22" height="4" rx="1" fill="#facc15"><animate attributeName="fill-opacity" values=".4;1;.4" dur="2.4s" repeatCount="indefinite"/></rect><rect x="59" y="192" width="22" height="4" rx="1" fill="#16a34a" fill-opacity=".7"/></g>
+    <text x="98" y="178" class="num" style="fill:#16a34a">06</text>
+    <text x="98" y="196" class="lbl">Hyperphosphorescent</text>
+    <text x="98" y="213" class="lbl">OLEDs</text>
+  </g>
+</g>
+</svg>

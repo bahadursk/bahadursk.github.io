@@ -748,3 +748,8 @@ ul,ol{margin:0;padding-left:1.2rem}
 .online-book-card img{width:100%;height:auto;border-radius:14px;box-shadow:0 14px 34px rgba(30,16,64,.18)}
 .online-book .serif-list li{padding:.35rem 0}
 @media (max-width:780px){.online-book-grid{grid-template-columns:1fr}.online-book .online-book-card{max-width:none}}
+
+/* Animated research diagrams */
+.anim-figure img{object-fit:contain;background:transparent;box-shadow:0 20px 52px rgba(124,58,237,.12)}
+.anim-figure figcaption{position:static;margin-top:12px}
+.highlight-figure img[src$=".svg"]{object-fit:contain;border:0;box-shadow:0 18px 44px rgba(124,58,237,.12);border-radius:24px}
