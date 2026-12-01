@@ -770,3 +770,15 @@ ul,ol{margin:0;padding-left:1.2rem}
 .book-india a{font-weight:700;color:#b45309}
 @media (max-width:1080px){.books-grid{grid-template-columns:1fr}}
 @media (max-width:560px){.book-box{grid-template-columns:1fr;padding:1.3rem}.book-box .book-cover{max-width:170px}.book-actions .btn{width:auto}}
+
+/* Coding Molecules: Amazon stores list */
+.store-list{margin:0 0 .9rem;font-family:'Inter',sans-serif;font-size:.86rem}
+.store-list summary{cursor:pointer;font-weight:700;color:var(--maroon);padding:.35rem 0}
+.store-list ul{list-style:none;margin:.4rem 0 0;padding:.3rem .9rem;background:rgba(255,255,255,.65);border:1px solid rgba(167,139,250,.25);border-radius:12px;columns:1}
+.store-list li{display:flex;justify-content:space-between;gap:.8rem;padding:.38rem 0;border-bottom:1px solid var(--rule);color:var(--ink-soft)}
+.store-list li:last-child{border-bottom:0}
+.store-list small{color:var(--muted);font-size:.76rem}
+.store-list li a{font-weight:600;color:var(--maroon)}
+.store-list li.store-india{background:rgba(255,153,51,.12);margin:0 -.9rem;padding:.38rem .9rem}
+.store-list li.store-india a{color:#b45309}
+.store-list li>span:last-child{white-space:nowrap}
