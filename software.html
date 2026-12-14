@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Software: ExciLens — AURA Lab</title>
+  <meta name="description" content="ExciLens: a powerful interactive analysis and visualization suite for excited-state quantum chemistry calculations, developed at AURA Lab. Free download from Zenodo, MIT license.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,300..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+<header class="masthead github-header-fix">
+  <div class="masthead-inner">
+    <a class="brand" href="index.html" aria-label="AURA Lab home">
+      <img src="assets/img/logo-aura.svg" alt="AURA Lab Logo" class="brand-logo" width="420" height="120">
+      <span class="sr-only">Dr. Bahadur Sk · AURA Lab</span>
+    </a>
+    <button class="menu-toggle" data-menu-btn aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" data-nav aria-label="Primary">
+      <a class="" href="index.html">Home</a><a class="" href="about.html">Profile</a><a class="" href="research.html">Research</a><a class="active" href="software.html">Software</a><a class="" href="teaching.html">Teaching</a><a class="" href="publications.html">Publications</a><a class="" href="team.html">Group</a><a class="" href="news.html">News</a><a class="" href="openings.html">Openings</a><a class="" href="grants.html">Grants</a><a class="" href="gallery.html">Gallery</a><a class="" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="page-hero">
+    <div class="section-inner page-hero-grid sw-hero-grid">
+      <div>
+        <p class="page-eyebrow">Software &middot; ExciLens</p>
+        <h1 class="page-title">ExciLens: A powerful interactive analysis and visualization suite for excited-state quantum chemistry calculations.</h1>
+        <p class="lede">ExciLens turns the output of excited-state calculations into answers. Open a calculation and explore excited states, orbitals, charge-transfer character, spin&ndash;orbit coupling, intersystem crossing, phosphorescence rates, energy transfer, vibrations and thermochemistry in one place, then export publication-ready figures and tables in a few clicks.</p>
+        <p class="sw-badges">
+          <a href="https://doi.org/10.5281/zenodo.25192075" target="_blank" rel="noreferrer"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25192075.svg" alt="DOI 10.5281/zenodo.25192075" width="191" height="20"></a>
+          <span class="sw-pill">MIT License</span>
+          <span class="sw-pill">Windows &middot; Linux</span>
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://zenodo.org/records/25192076" target="_blank" rel="noreferrer">Download from Zenodo &rsaquo;</a>
+          <a class="btn btn-line" href="#features">Explore the features &rsaquo;</a>
+        </div>
+      </div>
+      <figure class="highlight-figure sw-shot">
+        <img src="assets/img/software/excilens-style-panel-cyber.jpg" alt="ExciLens main window: a molecule with glowing glass-style orbital isosurfaces and the figure-styling panel" width="1500" height="900">
+        <figcaption>The ExciLens desktop app: 3D viewer, workspace and figure-styling panel.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="themes-section" id="features">
+    <div class="section-inner">
+      <p class="section-eyebrow">Features</p>
+      <h2 class="section-title">Everything an excited-state study needs, in one window</h2>
+      <div class="sw-feature-grid">
+        <article class="sw-feature">
+          <h3>Excited states and spectra</h3>
+          <ul>
+            <li>Singlet and triplet excited states with energies, oscillator strengths and leading orbital transitions</li>
+            <li>Broadened UV&ndash;Vis absorption spectra; IR and Raman spectra with adjustable line shape, width and scaling</li>
+            <li>Overlay measured spectra for direct comparison</li>
+          </ul>
+        </article>
+        <article class="sw-feature">
+          <h3>Hole&ndash;electron and charge-transfer analysis</h3>
+          <ul>
+            <li>Hole and electron densities, transition density and density difference in 3D</li>
+            <li>CT descriptors: &Delta;r, &Lambda; and inter-fragment charge transfer (IFCT)</li>
+            <li>Natural transition orbitals (NTOs)</li>
+            <li>Automatic nature of each state: &pi;&pi;*/n&pi;*, CT/LE/HLCT</li>
+          </ul>
+        </article>
+        <article class="sw-feature">
+          <h3>Transition dipoles</h3>
+          <ul>
+            <li>Transition dipole moments drawn as 3D arrows on the molecule</li>
+            <li>Angles between states and to a chosen bond, plus orientation factors</li>
+          </ul>
+        </article>
+        <article class="sw-feature">
+          <h3>Spin&ndash;orbit coupling, ISC and RISC</h3>
+          <ul>
+            <li>Singlet&ndash;triplet SOC matrix elements as an interactive heat map</li>
+            <li>ISC and RISC rate estimates with temperature dependence</li>
+            <li>Vibronic spin&ndash;orbit coupling (VSOC) along normal modes</li>
+          </ul>
+        </article>
+        <article class="sw-feature">
+          <h3>Phosphorescence rate (k<sub>p</sub>)</h3>
+          <ul>
+            <li>k<sub>p</sub> from SOC-corrected TDDFT, per triplet sublevel and Boltzmann-averaged</li>
+            <li>Attribution of k<sub>p</sub> to the individual S<sub>0</sub>&rarr;S<sub>n</sub> intensity-borrowing channels, with the nature of each state</li>
+            <li>Thermal and vibronic k<sub>p</sub> averaged over vibrations and torsions</li>
+          </ul>
+        </article>
+        <article class="sw-feature">
+          <h3>Energy transfer (FRET)</h3>
+          <ul>
+            <li>Triplet&rarr;singlet and singlet&rarr;singlet F&ouml;rster transfer</li>
+            <li>Spectral overlap, F&ouml;rster radius, rates and efficiency versus distance and acceptor concentration</li>
+          </ul>
+        </article>
+        <article class="sw-feature">
+          <h3>Orbitals and densities</h3>
+          <ul>
+            <li>Molecular orbitals, electron density and spin density as 3D isosurfaces</li>
+            <li>MO energy-level diagrams, side by side for several molecules</li>
+          </ul>
+        </article>
+        <article class="sw-feature">
+          <h3>Thermochemistry and equilibria</h3>
+          <ul>
+            <li>Thermochemistry with quasi-RRHO corrections at any temperature and pressure</li>
+            <li>Reaction energies and equilibrium constants K<sub>p</sub> and K<sub>c</sub> with temperature dependence</li>
+          </ul>
+        </article>
+        <article class="sw-feature">
+          <h3>Compare, export and style</h3>
+          <ul>
+            <li>Multi-molecule comparison of photophysical parameters in one table and chart</li>
+            <li>Batch export to CSV and PNG</li>
+            <li>Rich figure styling: materials, glow, outlines, isosurface styles, colour presets, high-resolution PNG</li>
+          </ul>
+        </article>
+        <article class="sw-feature">
+          <h3>Files, privacy and platforms</h3>
+          <ul>
+            <li>Reads outputs from the major quantum-chemistry packages and standard structure and wavefunction formats</li>
+            <li>All parsing happens locally: your files never leave your computer</li>
+            <li>Desktop apps for Windows and Linux</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cap-block">
+    <div class="section-inner">
+      <p class="section-eyebrow">Screenshots</p>
+      <h2 class="section-title">A look inside ExciLens</h2>
+      <div class="sw-shots">
+        <figure class="sw-shot">
+          <img src="assets/img/software/excilens-hole-electron.jpg" alt="ExciLens excited-states view: list of singlet and triplet states, absorption spectrum and hole-electron analysis panel" width="1500" height="900" loading="lazy">
+          <figcaption>Excited states, absorption spectrum and hole&ndash;electron analysis.</figcaption>
+        </figure>
+        <figure class="sw-shot">
+          <img src="assets/img/software/excilens-spin-orbit.jpg" alt="ExciLens spin-orbit view: SOC heat map, singlet and triplet level diagram and ISC/RISC rate estimates" width="1500" height="900" loading="lazy">
+          <figcaption>Spin&ndash;orbit coupling heat map, state levels and ISC/RISC rates.</figcaption>
+        </figure>
+        <figure class="sw-shot">
+          <img src="assets/img/software/excilens-orbital-homo.jpg" alt="ExciLens orbitals view: HOMO isosurface on the molecule and an MO energy-level diagram" width="1500" height="900" loading="lazy">
+          <figcaption>3D orbitals and the MO energy-level diagram.</figcaption>
+        </figure>
+        <figure class="sw-shot">
+          <img src="assets/img/software/excilens-vibrations.jpg" alt="ExciLens vibrations view: normal-mode table and IR spectrum" width="1500" height="900" loading="lazy">
+          <figcaption>Normal modes and the IR spectrum.</figcaption>
+        </figure>
+        <figure class="sw-shot sw-shot-wide">
+          <img src="assets/img/software/excilens-style-presets.jpg" alt="Ten figure-style presets applied to the same orbital isosurface" width="1440" height="354" loading="lazy">
+          <figcaption>Ten built-in figure styles applied to the same orbital.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="highlight-section">
+    <div class="section-inner cap-grid">
+      <article>
+        <p class="section-eyebrow">Download</p>
+        <h2 class="section-title">Get ExciLens</h2>
+        <p>The current release is archived on Zenodo, where you can download it freely. Newer Windows and Linux versions will be made available through GitHub.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://zenodo.org/records/25192076" target="_blank" rel="noreferrer">Zenodo record &rsaquo;</a>
+        </div>
+        <p class="course-meta">Released under the MIT License.</p>
+      </article>
+      <article>
+        <p class="section-eyebrow">How to cite</p>
+        <h2 class="section-title">Citing ExciLens</h2>
+        <p>If ExciLens helps your work, please cite it using the concept DOI, which always points to the latest version:</p>
+        <p class="sw-cite">Sk, B. <em>ExciLens: A powerful interactive analysis and visualization suite for excited-state quantum chemistry calculations</em>. Zenodo. <a href="https://doi.org/10.5281/zenodo.25192075" target="_blank" rel="noreferrer">https://doi.org/10.5281/zenodo.25192075</a></p>
+        <p><a href="https://doi.org/10.5281/zenodo.25192075" target="_blank" rel="noreferrer"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25192075.svg" alt="DOI 10.5281/zenodo.25192075" width="191" height="20"></a></p>
+      </article>
+    </div>
+  </section>
+</main>
+  <footer class="site-foot">
+    <div class="foot-inner">
+      <div class="foot-block">
+        <p class="foot-eyebrow">AURA Lab</p>
+        <p class="foot-name">Dr. Bahadur Sk</p>
+        <p class="foot-meta">Assistant Professor &middot; Department of Chemistry<br>KL University (Deemed to be University), Vaddeswaram, Andhra Pradesh 522302, India</p>
+        <p class="foot-meta"><a href="mailto:bahadursk@kluniversity.in">bahadursk@kluniversity.in</a></p>
+      </div>
+      <div class="foot-block">
+        <p class="foot-eyebrow">Explore</p>
+        <ul class="foot-links">
+          <li><a href="about.html">Profile</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="software.html">Software</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="team.html">Group</a></li>
+          <li><a href="openings.html">Openings</a></li>
+          <li><a href="grants.html">Grants</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="foot-block">
+        <p class="foot-eyebrow">Profiles</p>
+        <ul class="foot-links">
+          <li><a target="_blank" rel="noreferrer" href="https://scholar.google.com/citations?user=QRXRnK8AAAAJ&amp;hl=en">Google Scholar</a></li>
+          <li><a target="_blank" rel="noreferrer" href="https://orcid.org/0000-0002-7098-5429">ORCID</a></li>
+          <li><a target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/bahadursk/">LinkedIn</a></li>
+          <li><a target="_blank" rel="noreferrer" href="https://github.com/bahadursk">GitHub</a></li>
+          <li><a target="_blank" rel="noreferrer" href="https://twitter.com/Bahadursk">X / Twitter</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-rule">
+      <p>&copy; AURA Lab &middot; Dr. Bahadur Sk. All academic content reflects publicly listed scholarly records.</p>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
