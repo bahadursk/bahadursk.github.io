@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-guided materials design — AURA Interactive Lab</title>
+  <meta name="description" content="Making and testing one new molecule can take a chemist weeks. If a computer first learns the pattern that links a molecule’s shape to its colour and…">
+  <link rel="icon" href="../assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body style="--c:#0b7f75;--on:#fff">
+<a class="skip" href="#main">Skip to content</a>
+<header id="bar"><a class="brand" href="index.html">AURA Interactive Lab</a><nav id="tabs" aria-label="Research fields"><a href="ai-design.html" data-n="ai" title="AI-guided materials design" style="--t:#0b7f75;--ton:#fff" aria-current=page>1</a><a href="quantum.html" data-n="quantum" title="Quantum simulation of light-emitting molecules" style="--t:#17733b;--ton:#fff">2</a><a href="discovery.html" data-n="discovery" title="Data-driven discovery of new emitters" style="--t:#f0cf1d;--ton:#1e1040">3</a><a href="vibrations.html" data-n="vibrations" title="Molecular vibrations and brighter light" style="--t:#f59331;--ton:#1e1040">4</a><a href="triplets.html" data-n="triplets" title="Triplets, energy transfer and afterglow" style="--t:#c9221f;--ton:#fff">5</a><a href="oled.html" data-n="oled" title="Hyperphosphorescence and next-generation OLEDs" style="--t:#1f55c4;--ton:#fff">6</a></nav><a class="site" href="../research.html">Back to Research</a></header>
+<main id="main">
+<section class="head"><div><div><h1>AI-guided materials design</h1><p class="ask">Can a computer learn chemistry well enough to suggest the next molecule?</p></div><p>Making and testing one new molecule can take a chemist weeks. If a computer first learns the pattern that links a molecule’s shape to its colour and brightness, it can point to the few worth making. Here you turn molecules into numbers, train a small neural network, and race an AI to the best answer.</p></div></section>
+<div class="wrap">
+<section class="part"><h2>How a computer reads a molecule</h2><p>A computer cannot look at a drawing. Instead, every atom reports what surrounds it, and each pattern switches on one light in a long row. Two molecules with similar rows are likely to behave alike.</p>
+<div class="sim" id="ai-1"><p class="q">Pick two molecules and click their atoms. Which pairs look alike to a computer?</p><div class="body"><noscript>This simulation needs JavaScript.</noscript></div><p class="goal" aria-live="polite"><b>Goal</b><span>Look 2 bonds or further and find two different molecules that are still at least 50% similar.</span></p></div>
+<p class="after">This row of switches is called a fingerprint. It is the first step in most of the machine-learning models used to screen emitters.</p><details><summary>The science behind this</summary><p>The fingerprint is a circular (Morgan) fingerprint computed live. Each atom starts with a hash of its element, number of neighbours and ring membership. The hash is then updated from its neighbours’ hashes once per bond of radius, and folded into 256 bits. Similarity is the Tanimoto coefficient:</p><p class="eq">T = |A ∩ B| / |A ∪ B|</p><p>Bond orders and hydrogens are left out, so the values differ from those of a full cheminformatics package.</p></details></section>
+<section class="part"><h2>Train a neural network</h2><p>The network sees a few molecules and must guess the rest of the map. The property it learns is the singlet–triplet gap, the small energy step that decides whether an OLED emitter wastes its energy.</p>
+<div class="sim" id="ai-2"><p class="q">Press Train. Does the network learn the real pattern, or only memorise its examples?</p><div class="body"><noscript>This simulation needs JavaScript.</noscript></div><p class="goal" aria-live="polite"><b>Goal</b><span>Bring the error on new molecules below 0.030 eV.</span></p></div>
+<p class="after">With few or noisy examples the training error keeps falling while the error on new molecules stops improving. The network is memorising. More good data beats a bigger network.</p><details><summary>The science behind this</summary><p>The true map is not invented: each point is a carbazole–naphthalene molecule solved by the same quantum engine as on the <a href="quantum.html">quantum page</a>, for 13 twists and 9 acceptor strengths. The network has two hidden layers with tanh units. It is trained on the squared error with the Adam optimiser (learning rate 0.012). The test set holds 150 molecules without noise.</p></details></section>
+<section class="part"><h2>You against the AI</h2><p>Somewhere on this map is the brightest molecule. Each click is one expensive experiment, and you have ten. The AI plays the same game with the same two starting points.</p>
+<div class="sim" id="ai-3"><p class="q">Can you find the brightest molecule in ten experiments, before the AI does?</p><div class="body"><noscript>This simulation needs JavaScript.</noscript></div><p class="goal" aria-live="polite"><b>Goal</b><span>Finish a round level with the AI or ahead of it.</span></p></div>
+<p class="after">The AI balances two urges: go where it already found something good, and go where it knows least. Chemists use the same idea, called Bayesian optimisation, to choose their next experiment.</p><details><summary>The science behind this</summary><p>The AI fits a Gaussian process with a squared-exponential kernel to its measurements. It then measures the point with the highest upper confidence bound:</p><p class="eq">a(x) = μ(x) + κ σ(x), &nbsp; κ = 2, then 0.8 for the last rounds</p><p>The landscape is random and has nothing to do with real molecules. A new one is made each round.</p></details></section>
+</div>
+<section class="papers"><div><h2>From our group’s papers</h2><ul><li><a target="_blank" rel="noreferrer" href="https://doi.org/10.1039/D6TC00909C">A Design Strategy for Inducing Delayed Fluorescence via Molecular Flexibility: Structure-Property Relationships in Organic Emitters</a><small>J. Mater. Chem. C 2026</small></li><li><a target="_blank" rel="noreferrer" href="https://doi.org/10.1039/D5TC01563D">Improving external quantum efficiency and efficiency roll-off in OLEDs: a study on donor linkage and acceptor nitrogen atom position optimization in TADF emitters</a><small>J. Mater. Chem. C 2025</small></li></ul></div></section>
+<nav class="next" aria-label="Next field"><div><a href="quantum.html">Next: Quantum simulation of light-emitting molecules ›</a><a class="sm" href="index.html">All six fields</a><a class="sm" href="../research.html">Back to Research</a></div></nav>
+</main>
+<script src="js/lab.js"></script>
+<script src="js/chem.js"></script>
+<script src="js/ai.js"></script>
+</body>
+</html>

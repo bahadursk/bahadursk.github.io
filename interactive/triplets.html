@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Triplets, energy transfer and afterglow — AURA Interactive Lab</title>
+  <meta name="description" content="Most glowing dyes stop the instant you switch off the lamp. A few store the energy in a slow “triplet” state and let it out over seconds. By handing…">
+  <link rel="icon" href="../assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body style="--c:#c9221f;--on:#fff">
+<a class="skip" href="#main">Skip to content</a>
+<header id="bar"><a class="brand" href="index.html">AURA Interactive Lab</a><nav id="tabs" aria-label="Research fields"><a href="ai-design.html" data-n="ai" title="AI-guided materials design" style="--t:#0b7f75;--ton:#fff">1</a><a href="quantum.html" data-n="quantum" title="Quantum simulation of light-emitting molecules" style="--t:#17733b;--ton:#fff">2</a><a href="discovery.html" data-n="discovery" title="Data-driven discovery of new emitters" style="--t:#f0cf1d;--ton:#1e1040">3</a><a href="vibrations.html" data-n="vibrations" title="Molecular vibrations and brighter light" style="--t:#f59331;--ton:#1e1040">4</a><a href="triplets.html" data-n="triplets" title="Triplets, energy transfer and afterglow" style="--t:#c9221f;--ton:#fff" aria-current=page>5</a><a href="oled.html" data-n="oled" title="Hyperphosphorescence and next-generation OLEDs" style="--t:#1f55c4;--ton:#fff">6</a></nav><a class="site" href="../research.html">Back to Research</a></header>
+<main id="main">
+<section class="head"><div><div><h1>Triplets, energy transfer and afterglow</h1><p class="ask">How can a material keep glowing after the light goes out?</p></div><p>Most glowing dyes stop the instant you switch off the lamp. A few store the energy in a slow “triplet” state and let it out over seconds. By handing that stored energy to a second dye, we can choose the colour of the afterglow. It is useful for security marks, imaging and displays.</p></div></section>
+<div class="wrap">
+<section class="part"><h2>Paint with stored light</h2><p>This sheet remembers ultraviolet light. Write on it and watch the message fade. Then mix in a red dye, which collects the stored energy and glows in its own colour.</p>
+<div class="sim" id="triplets-1"><p class="q">Write a message. Can you make it glow red and still read it five seconds later?</p><div class="body"><noscript>This simulation needs JavaScript.</noscript></div><p class="goal" aria-live="polite"><b>Goal</b><span>Keep red writing readable for 5 seconds after the light goes off.</span></p></div>
+<p class="after">There is a price. The red dye empties the store faster, so more dye gives a brighter but shorter glow. Cooling closes the leak that turns stored energy into heat.</p><details><summary>The science behind this</summary><p>Each point holds a triplet population that decays at one total rate:</p><p class="eq">dT/dt = −(k<sub>p</sub> + k<sub>nr</sub>(T) + k<sub>FRET</sub>) T</p><p>Here k<sub>p</sub> = 0.32 s⁻¹, k<sub>FRET</sub> = 0.55 s⁻¹ per percent of dye, and k<sub>nr</sub> has a 0.5 eV barrier. These are illustrative values in the range of organic afterglow materials, not data for one compound. The screen compresses brightness as the eye does.</p></details></section>
+<section class="part"><h2>Pass energy without touching</h2><p>Two molecules can swap energy across empty space, like one tuning fork setting off another. Distance, alignment and matching colours all count.</p>
+<div class="sim" id="triplets-2"><p class="q">Drag the acceptor and turn the antennas. How far can the energy jump?</p><div class="body"><noscript>This simulation needs JavaScript.</noscript></div><p class="goal" aria-live="polite"><b>Goal</b><span>Starting from a triplet, pass on at least 80% across 3.5 nm or more.</span></p></div>
+<p class="after">A triplet passes energy very slowly, but it also waits very long. The race between the two is what counts, and that lets a dark triplet light up a bright red fluorescent dye.</p><details><summary>The science behind this</summary><p>This is Förster theory, with the overlap integral J computed from the two spectra shown and a peak absorption of 90,000 M⁻¹cm⁻¹:</p><p class="eq">k<sub>FRET</sub> = (1/τ<sub>D</sub>)(R₀/r)⁶, &nbsp; R₀ = 0.02108 (κ² Φ<sub>D</sub> n⁻⁴ J)<sup>1/6</sup> nm</p><p>The refractive index is 1.75. The singlet donor has a yield of 70% and a lifetime of 5 ns; the triplet donor has 20% and 1 s. The alignment factor κ² is taken in the plane of the drawing. Random orientations average ⅔.</p></details></section>
+<section class="part"><h2>Triplets in a crowd</h2><p>Inside an OLED film, triplets hop from molecule to molecule until something happens. They may meet a light-emitting guest, a defect, or another triplet.</p>
+<div class="sim" id="triplets-3"><p class="q">Ask for a brighter screen. How many triplets survive?</p><div class="body"><noscript>This simulation needs JavaScript.</noscript></div><p class="goal" aria-live="polite"><b>Goal</b><span>Turn at least 80% into light with a brightness setting of 3 or more. Give it a few seconds to count.</span></p></div>
+<p class="after">Guests must be plentiful enough to catch triplets, and quick enough to be free again before the next one arrives.</p><details><summary>The science behind this</summary><p>This is a kinetic Monte Carlo simulation on a 44 × 28 lattice. Each step a free triplet hops to a random neighbour. It is trapped by an empty guest, lost at a defect (1.2% of sites), or destroyed if the site is taken. Free triplets also die with a chance of 1 in 260 per step. When two meet, one is lost.</p></details></section>
+</div>
+<section class="papers"><div><h2>From our group’s papers</h2><ul><li><a target="_blank" rel="noreferrer" href="https://doi.org/10.1002/adfm.202211604">Selective Triplet–Singlet Förster-Resonance Energy Transfer for Bright Red Afterglow Emission</a><small>Adv. Funct. Mater. 2023</small></li><li><a target="_blank" rel="noreferrer" href="https://doi.org/10.1039/D3CC00748K">Förster resonance energy transfer involving the triplet state</a><small>Chem. Commun. 2023</small></li><li><a target="_blank" rel="noreferrer" href="https://doi.org/10.1002/advs.202308897">Symmetry-Breaking Triplet Excited State Enhances Red Afterglow Enabling Ubiquitous Afterglow Readout</a><small>Adv. Sci. 2024</small></li><li><a target="_blank" rel="noreferrer" href="https://doi.org/10.1021/acs.jpclett.5c00429">Synchronizing the nπ* Transition Dipole in a Benzoyl-Linked N-Fused Ring for Highly Efficient Yellow Afterglow</a><small>J. Phys. Chem. Lett. 2025</small></li></ul></div></section>
+<nav class="next" aria-label="Next field"><div><a href="oled.html">Next: Hyperphosphorescence and next-generation OLEDs ›</a><a class="sm" href="index.html">All six fields</a><a class="sm" href="../research.html">Back to Research</a></div></nav>
+</main>
+<script src="js/lab.js"></script>
+<script src="js/chem.js"></script>
+<script src="js/triplets.js"></script>
+</body>
+</html>

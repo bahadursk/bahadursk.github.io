@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hyperphosphorescence and next-generation OLEDs — AURA Interactive Lab</title>
+  <meta name="description" content="In an OLED screen, electricity makes tiny packets of energy called excitons, and each can become one particle of light. Three in four are born…">
+  <link rel="icon" href="../assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body style="--c:#1f55c4;--on:#fff">
+<a class="skip" href="#main">Skip to content</a>
+<header id="bar"><a class="brand" href="index.html">AURA Interactive Lab</a><nav id="tabs" aria-label="Research fields"><a href="ai-design.html" data-n="ai" title="AI-guided materials design" style="--t:#0b7f75;--ton:#fff">1</a><a href="quantum.html" data-n="quantum" title="Quantum simulation of light-emitting molecules" style="--t:#17733b;--ton:#fff">2</a><a href="discovery.html" data-n="discovery" title="Data-driven discovery of new emitters" style="--t:#f0cf1d;--ton:#1e1040">3</a><a href="vibrations.html" data-n="vibrations" title="Molecular vibrations and brighter light" style="--t:#f59331;--ton:#1e1040">4</a><a href="triplets.html" data-n="triplets" title="Triplets, energy transfer and afterglow" style="--t:#c9221f;--ton:#fff">5</a><a href="oled.html" data-n="oled" title="Hyperphosphorescence and next-generation OLEDs" style="--t:#1f55c4;--ton:#fff" aria-current=page>6</a></nav><a class="site" href="../research.html">Back to Research</a></header>
+<main id="main">
+<section class="head"><div><div><h1>Hyperphosphorescence and next-generation OLEDs</h1><p class="ask">What would the perfect phone screen be made of?</p></div><p>In an OLED screen, electricity makes tiny packets of energy called excitons, and each can become one particle of light. Three in four are born “dark”. The history of OLEDs is the story of rescuing them. Hyperphosphorescence is the newest chapter: one molecule catches them all, and another turns them into pure colour.</p></div></section>
+<div class="wrap">
+<section class="part"><h2>Five generations of OLED</h2><p>Yellow dots are born bright and blue dots are born dark. Watch where they end up in each generation.</p>
+<div class="sim" id="oled-1"><p class="q">Follow the blue dots. Which generation wastes the fewest?</p><div class="body"><noscript>This simulation needs JavaScript.</noscript></div><p class="goal" aria-live="polite"><b>Goal</b><span>In the hyperphosphorescent OLED, turn at least 85% into pure narrow light.</span></p></div>
+<p class="after">Spacing is everything. Bring the two molecules too close and dark triplets leak across. Move them too far apart and the energy never arrives.</p><details><summary>The science behind this</summary><p>Excitons follow competing rates from state to state, chosen at random in proportion to each rate. The bars show the exact result. Long-range Förster transfer falls as (4 nm/r)⁶ and short-range Dexter transfer to the dark triplet falls as exp(−2r/0.3 nm). The rates are typical orders of magnitude for each class of emitter, not data for one device.</p></details></section>
+<section class="part"><h2>Turn up the brightness</h2><p>OLEDs lose efficiency when driven hard, because waiting triplets collide. A fast hand-over empties the waiting room.</p>
+<div class="sim" id="oled-2"><p class="q">Drive the screen to 10,000 cd/m². How much efficiency can you keep?</p><div class="body"><noscript>This simulation needs JavaScript.</noscript></div><p class="goal" aria-live="polite"><b>Goal</b><span>Keep at least 90% of the peak efficiency at 10,000 cd/m².</span></p></div>
+<p class="after">Faster transfer keeps excitons apart in time. Fewer collisions also mean less damage, so the device should last longer.</p><details><summary>The science behind this</summary><p>The steady state balances generation, decay and triplet–triplet annihilation in the emitting layer:</p><p class="eq">J / (e d) = k T + ½ k<sub>TT</sub> T², &nbsp; EQE = 0.95 η<sub>out</sub> k T e d / J</p><p>Here k = 1/τ + k<sub>FRET</sub>. Current is converted into brightness for a blue emitter at 462 nm with a width of 20 nm. Charge balance is taken as perfect.</p></details></section>
+<section class="part"><h2>Build your own display</h2><p>A screen mixes three colours to make all the others. The purer the three, the larger the triangle of colours it can show.</p>
+<div class="sim" id="oled-3"><p class="q">Tune three emitters. How much of the ultra-HD colour target can you cover?</p><div class="body"><noscript>This simulation needs JavaScript.</noscript></div><p class="goal" aria-live="polite"><b>Goal</b><span>Cover at least 85% of the BT.2020 colour area.</span></p></div>
+<p class="after">Narrow emission is the key. It is the reason hyperphosphorescence hands its energy to a narrowband emitter.</p><details><summary>The science behind this</summary><p>Each emitter is a Gaussian spectrum. Colour coordinates use the CIE 1931 colour matching functions in the analytic form of Wyman, Sloan and Shirley (2013). Coverage is the overlap of your triangle with the BT.2020 triangle in the xy plane. Your own screen cannot show the most saturated colours, so they look paler here.</p></details></section>
+</div>
+<section class="papers"><div><h2>From our group’s papers</h2><ul><li><a target="_blank" rel="noreferrer" href="https://doi.org/10.26434/chemrxiv.15000449/v1">Sub-microsecond Delayed Fluorescence Enabled by Molecular Engineering of Triazatruxene Emitters for High-Performance OLEDs with Suppressed Efficiency Rolloff</a><small>ChemRxiv 2026 (preprint)</small></li><li><a target="_blank" rel="noreferrer" href="https://doi.org/10.1039/D5TC01563D">Improving external quantum efficiency and efficiency roll-off in OLEDs: a study on donor linkage and acceptor nitrogen atom position optimization in TADF emitters</a><small>J. Mater. Chem. C 2025</small></li><li><a target="_blank" rel="noreferrer" href="https://doi.org/10.1039/D1TC03849D">High-Performance Non-doped Green Organic Light Emitting Diode via delayed fluorescence</a><small>J. Mater. Chem. C 2021</small></li><li><a target="_blank" rel="noreferrer" href="https://doi.org/10.1039/D1CC04972K">Ultrathin Non-doped Thermally Activated Delayed Fluorescence Emitting Layer for Highly Efficient Organic Light-Emitting Diodes</a><small>Chem. Commun. 2021</small></li></ul></div></section>
+<nav class="next" aria-label="Next field"><div><a href="ai-design.html">Next: AI-guided materials design ›</a><a class="sm" href="index.html">All six fields</a><a class="sm" href="../research.html">Back to Research</a></div></nav>
+</main>
+<script src="js/lab.js"></script>
+<script src="js/chem.js"></script>
+<script src="js/oled.js"></script>
+</body>
+</html>

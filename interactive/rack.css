@@ -1,0 +1,24 @@
+/* The glowing vials: way in to the interactive lab. Used on research.html and on the lab's front page. */
+.uv{background:#120a29;color:#f4effc;font-family:Inter,system-ui,sans-serif;overflow:hidden}
+.uv-in{width:min(1180px,calc(100% - 2rem));margin-inline:auto;padding:clamp(32px,5vw,64px) 0 clamp(28px,4vw,48px)}
+.uv h1,.uv h2{font-family:'Cormorant Garamond',Garamond,serif;font-weight:600;font-size:clamp(2.1rem,4.4vw,3.4rem);line-height:1.04;color:#fff;margin:0 0 .8rem;max-width:20ch;text-wrap:balance}
+.uv p{margin:0;max-width:62ch;line-height:1.6;color:#d9cff0;font-size:1.02rem}
+.uv-top{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-end;justify-content:space-between}
+.uv-lamp{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:8px 22px 8px 12px;border-radius:999px;border:1.5px solid #8f7cc4;background:transparent;color:#fff;font:600 1rem Inter,system-ui,sans-serif;cursor:pointer}
+.uv-lamp i{width:46px;height:26px;border-radius:99px;background:#4a3d70;position:relative;flex:none;transition:background .2s}.uv-lamp i::after{content:"";position:absolute;width:20px;height:20px;left:3px;top:3px;border-radius:50%;background:#fff;transition:transform .2s}
+.uv-lamp[aria-pressed=true] i{background:#8b5cf6}.uv-lamp[aria-pressed=true] i::after{transform:translateX(20px)}
+.uv a:focus-visible,.uv button:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:12px}
+.uv-rack{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0 12px;margin:26px 0 0;position:relative;list-style:none;padding:0}
+.uv-rack::before{content:"";position:absolute;inset:0 0 auto;height:5px;border-radius:9px;background:#5d4d8c;transition:background .15s,box-shadow .15s}
+.uv.lit .uv-rack::before{background:#c4a8ff;box-shadow:0 0 28px 6px #8b5cf6}
+.uv-rack a{display:block;color:#f4effc;text-decoration:none;text-align:center;padding:22px 4px 8px}
+.uv-rack svg{display:block;width:100%;max-width:150px;margin:0 auto;overflow:visible}
+.uv-rack .glow{opacity:0;transition:opacity .12s linear}.uv.lit .glow{opacity:1}
+.uv .slow .glow{transition:opacity 6s cubic-bezier(.1,.6,.3,1)}.uv.lit .slow .glow{transition:opacity .3s}
+.uv-rack a svg{transition:transform .25s}.uv-rack a:hover svg{transform:translateY(-6px)}
+.uv-rack b{display:block;font-weight:600;font-size:1rem;line-height:1.3;margin-top:12px}.uv-rack a:hover b{text-decoration:underline;text-underline-offset:4px}
+.uv-rack small{display:block;color:#c3b6e0;font-size:.85rem;margin-top:4px;line-height:1.4}
+.uv .uv-say{min-height:3.2em;margin-top:18px;max-width:none}
+.uv-go{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:#fff;color:#1e1040!important;font-weight:600;text-decoration:none;margin-top:14px}
+@media(max-width:760px){.uv-rack{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 8px}.uv-rack svg{max-width:104px}.uv-rack small{display:none}.uv-rack b{font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){.uv *{transition:none!important}}
