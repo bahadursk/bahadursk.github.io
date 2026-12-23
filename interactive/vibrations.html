@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Molecular vibrations and brighter light — AURA Interactive Lab</title>
+  <meta name="description" content="Molecules never sit still. They stretch, bend and twist trillions of times a second. After a molecule absorbs light, those motions can steal the…">
+  <link rel="icon" href="../assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body style="--c:#f59331;--on:#1e1040">
+<a class="skip" href="#main">Skip to content</a>
+<header id="bar"><a class="brand" href="index.html">AURA Interactive Lab</a><nav id="tabs" aria-label="Research fields"><a href="ai-design.html" data-n="ai" title="AI-guided materials design" style="--t:#0b7f75;--ton:#fff">1</a><a href="quantum.html" data-n="quantum" title="Quantum simulation of light-emitting molecules" style="--t:#17733b;--ton:#fff">2</a><a href="discovery.html" data-n="discovery" title="Data-driven discovery of new emitters" style="--t:#f0cf1d;--ton:#1e1040">3</a><a href="vibrations.html" data-n="vibrations" title="Molecular vibrations and brighter light" style="--t:#f59331;--ton:#1e1040" aria-current=page>4</a><a href="triplets.html" data-n="triplets" title="Triplets, energy transfer and afterglow" style="--t:#c9221f;--ton:#fff">5</a><a href="oled.html" data-n="oled" title="Hyperphosphorescence and next-generation OLEDs" style="--t:#1f55c4;--ton:#fff">6</a></nav><a class="site" href="../research.html">Back to Research</a></header>
+<main id="main">
+<section class="head"><div><div><h1>Molecular vibrations and brighter light</h1><p class="ask">Why do some molecules shine while others only get warm?</p></div><p>Molecules never sit still. They stretch, bend and twist trillions of times a second. After a molecule absorbs light, those motions can steal the energy and turn it into heat. Stiffer molecules lose less, so they shine brighter and in purer colours.</p></div></section>
+<div class="wrap">
+<section class="part"><h2>Watch a molecule shake</h2><p>Every molecule has its own set of vibrations, like the notes of a bell. Slow, floppy twists are the troublemakers.</p>
+<div class="sim" id="vibrations-1"><p class="q">Find the slow twist of the two loose rings. Which molecule gets rid of it?</p><div class="body"><noscript>This simulation needs JavaScript.</noscript></div><p class="goal" aria-live="polite"><b>Goal</b><span>See the slowest vibration of “Two loose rings”, then switch to the molecule fused into four rings.</span></p></div>
+<p class="after">Fusing rings removes the loose bond, and the twist goes with it. Chemists call this rigidification.</p><details><summary>The science behind this</summary><p>The skeleton is treated as masses on springs in three dimensions, with stretching, angle and torsion terms. The mass-weighted Hessian is computed numerically and diagonalised:</p><p class="eq">M<sup>−½</sup> K M<sup>−½</sup> u = ω² u</p><p>Hydrogens are merged into their carbons and the springs are typical aromatic values, so frequencies are approximate. As a check, benzene’s two lowest out-of-plane bends come out at 413 and 715 cm⁻¹, against about 400 and 705 cm⁻¹ measured. The biphenyl skeleton is shown flat, whereas the real molecule is twisted.</p></details></section>
+<section class="part"><h2>How shape change blurs colour</h2><p>When light hits a molecule, its ideal shape suddenly changes. It swings like a pendulum, settles, and only then gives light back. The bigger the change, the broader and more washed-out the colour.</p>
+<div class="sim" id="vibrations-2"><p class="q">Which slider turns a broad glow into one sharp line?</p><div class="body"><noscript>This simulation needs JavaScript.</noscript></div><p class="goal" aria-live="polite"><b>Goal</b><span>Make the emission no wider than 20 nm.</span></p></div>
+<p class="after">Displays need narrow emission for pure colours. Emitters that hardly change shape, such as rigid multi-resonance molecules, come closest.</p><details><summary>The science behind this</summary><p>Both states are harmonic with the same frequency. Line strengths are Franck–Condon factors at low temperature, and emission carries an ν³ weight:</p><p class="eq">I<sub>0→n</sub> ∝ ν³ e<sup>−S</sup> S<sup>n</sup> / n!</p><p>The moving hump is the exact wave packet of a displaced oscillator, with damping added by hand. The spectrum’s fill is its true colour from the CIE 1931 functions.</p></details></section>
+<section class="part"><h2>Why deep red is so hard</h2><p>The redder the light, the smaller the energy step, and the easier it is for bond vibrations to soak it up. Chemists call this the energy gap law.</p>
+<div class="sim" id="vibrations-3"><p class="q">Pull the colour into the near infrared. Can you keep the molecule shining?</p><div class="body"><noscript>This simulation needs JavaScript.</noscript></div><p class="goal" aria-live="polite"><b>Goal</b><span>Keep the quantum yield at 50% or more at 740 nm or beyond.</span></p></div>
+<p class="after">Replacing hydrogen with heavier deuterium slows the vibrations. More of them are then needed to swallow the energy, so more light escapes.</p><details><summary>The science behind this</summary><p>Shining follows the Strickler–Berg relation and leaking follows the weak-coupling energy gap law of Englman and Jortner, with an electronic coupling C of 1500 cm⁻¹:</p><p class="eq">k<sub>r</sub> = ν² f / 1.5, &nbsp; k<sub>nr</sub> = (C²√(2π) / ħ√(ħωΔE)) e<sup>−S</sup> e<sup>−γΔE/ħω</sup>, &nbsp; γ = ln(ΔE / Sħω) − 1</p></details></section>
+</div>
+<section class="papers"><div><h2>From our group’s papers</h2><ul><li><a target="_blank" rel="noreferrer" href="https://doi.org/10.1039/D4TC04829F">Deciphering carbon–sulfur rotational distribution in a crystalline host for enhanced red persistent organic phosphorescence</a><small>J. Mater. Chem. C 2025</small></li><li><a target="_blank" rel="noreferrer" href="https://doi.org/10.1039/C5CE02489G">C–C coupling over Schiff base condensation: a rational design strategy for a strongly fluorescent molecular material</a><small>CrystEngComm 2016</small></li><li><a target="_blank" rel="noreferrer" href="https://doi.org/10.1039/D6TC00909C">A Design Strategy for Inducing Delayed Fluorescence via Molecular Flexibility: Structure-Property Relationships in Organic Emitters</a><small>J. Mater. Chem. C 2026</small></li></ul></div></section>
+<nav class="next" aria-label="Next field"><div><a href="triplets.html">Next: Triplets, energy transfer and afterglow ›</a><a class="sm" href="index.html">All six fields</a><a class="sm" href="../research.html">Back to Research</a></div></nav>
+</main>
+<script src="js/lab.js"></script>
+<script src="js/chem.js"></script>
+<script src="js/vibrations.js"></script>
+</body>
+</html>

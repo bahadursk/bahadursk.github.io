@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data-driven discovery of new emitters — AURA Interactive Lab</title>
+  <meta name="description" content="There are more possible molecules than anyone could ever make. So we build them on a computer first, test each one there, and keep only the best.…">
+  <link rel="icon" href="../assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body style="--c:#f0cf1d;--on:#1e1040">
+<a class="skip" href="#main">Skip to content</a>
+<header id="bar"><a class="brand" href="index.html">AURA Interactive Lab</a><nav id="tabs" aria-label="Research fields"><a href="ai-design.html" data-n="ai" title="AI-guided materials design" style="--t:#0b7f75;--ton:#fff">1</a><a href="quantum.html" data-n="quantum" title="Quantum simulation of light-emitting molecules" style="--t:#17733b;--ton:#fff">2</a><a href="discovery.html" data-n="discovery" title="Data-driven discovery of new emitters" style="--t:#f0cf1d;--ton:#1e1040" aria-current=page>3</a><a href="vibrations.html" data-n="vibrations" title="Molecular vibrations and brighter light" style="--t:#f59331;--ton:#1e1040">4</a><a href="triplets.html" data-n="triplets" title="Triplets, energy transfer and afterglow" style="--t:#c9221f;--ton:#fff">5</a><a href="oled.html" data-n="oled" title="Hyperphosphorescence and next-generation OLEDs" style="--t:#1f55c4;--ton:#fff">6</a></nav><a class="site" href="../research.html">Back to Research</a></header>
+<main id="main">
+<section class="head"><div><div><h1>Data-driven discovery of new emitters</h1><p class="ask">How do you find one good molecule among thousands?</p></div><p>There are more possible molecules than anyone could ever make. So we build them on a computer first, test each one there, and keep only the best. This page has just built its own library: thousands of donor–acceptor molecules, each solved by a small quantum engine while you read.</p></div></section>
+<div class="wrap">
+<div id="build" class="part" role="status" style="padding-bottom:0"><p class="cap" style="max-width:none"><span>Building the library…</span></p><progress value="0" max="1" aria-label="Library progress"></progress></div>
+<section class="part"><h2>Sieve the library</h2><p>Every dot is a molecule. The best are bright and have a small gap, near the top left. That corner is almost empty, which is what makes the search hard.</p>
+<div class="sim" id="discovery-1"><p class="q">Tighten the limits one at a time. Which one throws away the most molecules?</p><div class="body"><noscript>This simulation needs JavaScript.</noscript></div><p class="goal" aria-live="polite"><b>Goal</b><span>Keep between 1 and 10 leads with a gap of 0.20 eV or less and a brightness of 0.05 or more.</span></p></div>
+<p class="after">A real screening campaign works the same way: cheap tests first on everything, expensive tests later on the few survivors.</p><details><summary>The science behind this</summary><p>The library joins five diarylamine donors to nitrile and azine acceptors with up to three ring nitrogens. Duplicates are removed by comparing hashed graphs. Each molecule gets a fixed twist estimated from its bulk: about 50° for carbazole and 80 to 88° for the six-membered donors, less next to a ring nitrogen and more with a methyl bumper. Energies come from the Hückel and exchange model of the <a href="quantum.html">quantum page</a>. They show trends and are not predictions for real compounds.</p></details></section>
+<section class="part"><h2>Choose what matters</h2><p>No molecule wins at everything. You decide what counts, and the ranking changes at once.</p>
+<div class="sim" id="discovery-2"><p class="q">You need a blue emitter. What would you ask for?</p><div class="body"><noscript>This simulation needs JavaScript.</noscript></div><p class="goal" aria-live="polite"><b>Goal</b><span>Get six molecules within 15 nm of 460 nm, all with a gap below 0.20 eV, from at least four different donor–acceptor families.</span></p></div>
+<p class="after">Asking for variety costs a little score but protects you. If one family turns out to be unstable, the others are still in the running.</p><details><summary>The science behind this</summary><p>Each molecule scores a weighted sum of its gap, log f and distance from the target colour. The six are picked one after another, and each pick loses points for sharing a donor or an acceptor family with those already chosen.</p></details></section>
+<section class="part"><h2>Let the data teach you a rule</h2><p>Averages over many molecules reveal rules that no single one can show. Each square is one donor with one acceptor family.</p>
+<div class="sim" id="discovery-3"><p class="q">Which donor and acceptor belong together if you want red?</p><div class="body"><noscript>This simulation needs JavaScript.</noscript></div><p class="goal" aria-live="polite"><b>Goal</b><span>Find the pairing whose colour lies furthest to the red, and click it.</span></p></div>
+<p class="after">The strongest donors and the strongest acceptors meet in the reddest corner. A rule like this is worth more than one lead, because it tells you what to make next.</p><details><summary>The science behind this</summary><p>The squares show plain averages over every library member with that donor and acceptor family. The histogram compares a pairing with the whole library, each normalised to 100%.</p></details></section>
+</div>
+<section class="papers"><div><h2>From our group’s papers</h2><ul><li><a target="_blank" rel="noreferrer" href="https://doi.org/10.1039/D1TC05027C">Deep Blue Thermally Activated Delayed Fluorescence Emitter: A Balance between Charge Transfer and Color Purity</a><small>J. Mater. Chem. C 2022</small></li><li><a target="_blank" rel="noreferrer" href="https://doi.org/10.1039/D0TC02520H">N-rich Electron Acceptor: Triplet Harvesting in Multichromophoric Pyridoquinoxaline and Pyridopyrazine-Based Organic Emitters</a><small>J. Mater. Chem. C 2020</small></li></ul></div></section>
+<nav class="next" aria-label="Next field"><div><a href="vibrations.html">Next: Molecular vibrations and brighter light ›</a><a class="sm" href="index.html">All six fields</a><a class="sm" href="../research.html">Back to Research</a></div></nav>
+</main>
+<script src="js/lab.js"></script>
+<script src="js/chem.js"></script>
+<script src="js/discovery.js"></script>
+</body>
+</html>

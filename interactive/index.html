@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AURA Interactive Lab — Dr. Bahadur Sk</title>
+  <meta name="description" content="Eighteen interactive simulations that explain six research fields of AURA Lab, from machine learning and quantum chemistry to afterglow and OLEDs, for every visitor.">
+  <link rel="icon" href="../assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="lab.css">
+  <link rel="stylesheet" href="rack.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="bar"><a class="brand" href="index.html">AURA Interactive Lab</a><nav id="tabs" aria-label="Research fields"><a href="ai-design.html" data-n="ai" title="AI-guided materials design" style="--t:#0b7f75;--ton:#fff">1</a><a href="quantum.html" data-n="quantum" title="Quantum simulation of light-emitting molecules" style="--t:#17733b;--ton:#fff">2</a><a href="discovery.html" data-n="discovery" title="Data-driven discovery of new emitters" style="--t:#f0cf1d;--ton:#1e1040">3</a><a href="vibrations.html" data-n="vibrations" title="Molecular vibrations and brighter light" style="--t:#f59331;--ton:#1e1040">4</a><a href="triplets.html" data-n="triplets" title="Triplets, energy transfer and afterglow" style="--t:#c9221f;--ton:#fff">5</a><a href="oled.html" data-n="oled" title="Hyperphosphorescence and next-generation OLEDs" style="--t:#1f55c4;--ton:#fff">6</a></nav><a class="site" href="../research.html">Back to Research</a></header>
+<main id="main">
+<section class="uv" id="uv"><div class="uv-in"><div class="uv-top"><div><h1>Play with light and molecules</h1><p>Six research fields, eighteen simulations. No chemistry needed: every page starts in plain words, and the equations are one click away. Pick a vial to begin.</p></div><button type="button" class="uv-lamp" aria-pressed="false"><i></i>UV lamp</button></div><ul class="uv-rack"></ul><p class="uv-say" aria-live="polite"></p></div></section>
+<div class="wrap"><section class="part"><h2>What you can do here</h2><ul class="fields"><li><i style="background:#0b7f75;color:#fff">1</i><div><h3><a href="ai-design.html">AI-guided materials design</a></h3><p>Can a computer learn chemistry well enough to suggest the next molecule?</p><small>How a computer reads a molecule · Train a neural network · You against the AI</small></div></li><li><i style="background:#17733b;color:#fff">2</i><div><h3><a href="quantum.html">Quantum simulation of light-emitting molecules</a></h3><p>Where are the electrons, and what happens when light moves them?</p><small>Hold an electron wave in your hand · Twist a molecule, close the gap · Flip a spin</small></div></li><li><i style="background:#f0cf1d;color:#1e1040">3</i><div><h3><a href="discovery.html">Data-driven discovery of new emitters</a></h3><p>How do you find one good molecule among thousands?</p><small>Sieve the library · Choose what matters · Let the data teach you a rule</small></div></li><li><i style="background:#f59331;color:#1e1040">4</i><div><h3><a href="vibrations.html">Molecular vibrations and brighter light</a></h3><p>Why do some molecules shine while others only get warm?</p><small>Watch a molecule shake · How shape change blurs colour · Why deep red is so hard</small></div></li><li><i style="background:#c9221f;color:#fff">5</i><div><h3><a href="triplets.html">Triplets, energy transfer and afterglow</a></h3><p>How can a material keep glowing after the light goes out?</p><small>Paint with stored light · Pass energy without touching · Triplets in a crowd</small></div></li><li><i style="background:#1f55c4;color:#fff">6</i><div><h3><a href="oled.html">Hyperphosphorescence and next-generation OLEDs</a></h3><p>What would the perfect phone screen be made of?</p><small>Five generations of OLED · Turn up the brightness · Build your own display</small></div></li></ul></section><section class="part"><h2>How it works</h2><p>Every simulation has a question to explore and a goal to reach. The ring around each number at the top fills as you reach its goals, and your progress is kept only in this browser. The models are real equations solved on your device, simplified so that they respond at once. Each one says what it leaves out.</p></section></div>
+</main>
+<script src="js/lab.js"></script>
+<script src="js/rack.js"></script>
+</body>
+</html>
