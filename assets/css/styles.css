@@ -772,8 +772,12 @@ ul,ol{margin:0;padding-left:1.2rem}
 .book-actions .btn{padding:.6rem 1.05rem;font-size:.82rem}
 .book-india{background:linear-gradient(90deg,rgba(255,153,51,.16),rgba(255,255,255,.6),rgba(19,136,8,.12));border-left:4px solid #ff9933;border-radius:10px;padding:.7rem .9rem;font-family:'Inter',sans-serif;font-size:.86rem;color:var(--ink-soft)}
 .book-india a{font-weight:700;color:#b45309}
+.book-box-new{grid-column:1/-1;grid-template-columns:230px minmax(0,1fr);gap:36px;padding:2rem}
+.book-box-new::before{background:linear-gradient(90deg,#0d9488,#7c3aed,#db2777)}
+.book-box-new .book-title{font-size:2rem}
 @media (max-width:1080px){.books-grid{grid-template-columns:1fr}}
-@media (max-width:560px){.book-box{grid-template-columns:1fr;padding:1.3rem}.book-box .book-cover{max-width:170px}.book-actions .btn{width:auto}}
+@media (max-width:780px){.book-box-new{grid-template-columns:150px minmax(0,1fr);gap:24px;padding:1.6rem}.book-box-new .book-title{font-size:1.55rem}}
+@media (max-width:560px){.book-box,.book-box-new{grid-template-columns:1fr;padding:1.3rem}.book-box .book-cover{max-width:170px}.book-actions .btn{width:auto}}
 
 /* Coding Molecules: Amazon stores list */
 .store-list{margin:0 0 .9rem;font-family:'Inter',sans-serif;font-size:.86rem}
